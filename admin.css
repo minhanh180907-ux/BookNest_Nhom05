@@ -1,0 +1,422 @@
+
+/* =========================================
+   1. CÀI ĐẶT CHUNG
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f7f5;
+    color: #26372e;
+    font: 15px Arial, sans-serif;
+}
+
+
+/* =========================================
+   2. HEADER BOOKNEST
+========================================= */
+
+.admin-header {
+    background: #12634d;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 3px 16px #0002;
+}
+
+.admin-header-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.admin-brand strong {
+    font-size: 25px;
+}
+
+.admin-brand strong span {
+    font-size: 14px;
+    background: #e9f4ee;
+    color: #12634d;
+    border-radius: 12px;
+    padding: 4px 9px;
+}
+
+.admin-brand small {
+    display: block;
+    margin-top: 7px;
+    color: #d5f1e2;
+}
+
+
+/* =========================================
+   3. BỐ CỤC SIDEBAR VÀ NỘI DUNG
+========================================= */
+
+.admin-layout {
+    display: grid;
+
+    /* Sidebar trái và nội dung phải */
+    grid-template-columns: 245px minmax(0, 1fr);
+
+    gap: 24px;
+    max-width: 1400px;
+    margin: 28px auto;
+    padding: 0 20px;
+
+    /* Sidebar kéo dài theo chiều cao nội dung */
+    align-items: stretch;
+
+    /* Sidebar cao gần hết màn hình */
+    min-height: calc(100vh - 150px);
+}
+
+
+/* =========================================
+   4. MENU QUẢN TRỊ BÊN TRÁI
+========================================= */
+
+.admin-sidebar {
+    background: #12634d;
+    color: white;
+    border-radius: 13px;
+    padding: 17px;
+
+    box-shadow: 0 3px 12px #00000010;
+
+    /* Kéo dài toàn bộ chiều cao khu vực Admin */
+    align-self: stretch;
+    min-height: 100%;
+    height: auto;
+
+    /* Không dùng sticky để sidebar kéo dài tự nhiên */
+    position: relative;
+}
+
+
+/* Tiêu đề Menu */
+
+.sidebar-title {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #cce9dc;
+
+    padding: 5px 8px 14px;
+    border-bottom: 1px solid #ffffff30;
+}
+
+
+/* Danh sách menu dọc */
+
+.admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+
+/* Từng mục menu */
+
+.admin-nav a {
+    display: block;
+    width: 100%;
+
+    padding: 13px 14px;
+
+    color: white;
+    text-decoration: none;
+
+    border-radius: 8px;
+    background: #ffffff19;
+
+    transition: 0.2s;
+}
+
+
+/* Hiệu ứng khi rê chuột */
+
+.admin-nav a:hover {
+    background: #ffffff35;
+}
+
+
+/* Menu đang được chọn */
+
+.admin-nav a.active {
+    background: #ffffff35;
+    font-weight: bold;
+
+    border-left: 4px solid #b8ebcf;
+    padding-left: 10px;
+}
+
+
+/* Hiệu ứng khi dùng bàn phím */
+
+.admin-nav a:focus-visible {
+    outline: 2px solid #b8ebcf;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   5. KHU VỰC NỘI DUNG BÊN PHẢI
+========================================= */
+
+.admin-content {
+    min-width: 0;
+    min-height: 65vh;
+}
+
+.admin-content h1 {
+    font-size: 28px;
+    color: #173d32;
+    margin: 0 0 20px;
+}
+
+h2 {
+    font-size: 19px;
+}
+
+
+/* =========================================
+   6. PANEL VÀ THỐNG KÊ
+========================================= */
+
+.panel,
+.stat {
+    background: #fff;
+    border: 1px solid #e1eae3;
+    border-radius: 13px;
+
+    padding: 22px;
+    margin: 16px 0;
+
+    box-shadow: 0 2px 12px #00000006;
+}
+
+
+/* Các ô thống kê */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.stat b {
+    font-size: 32px;
+    color: #12634d;
+
+    display: block;
+    margin-top: 8px;
+}
+
+
+/* =========================================
+   7. BUTTON
+========================================= */
+
+.btn,
+button {
+    display: inline-block;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: #12634d;
+    color: white;
+
+    padding: 10px 15px;
+
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:hover,
+button:hover {
+    opacity: 0.9;
+}
+
+.btn.secondary {
+    background: #e9f3ed;
+    color: #12634d;
+}
+
+.btn.danger {
+    background: #b64343;
+}
+
+
+/* =========================================
+   8. FORM
+========================================= */
+
+input,
+select,
+textarea {
+    padding: 11px;
+    border: 1px solid #cbd9d0;
+    border-radius: 7px;
+
+    width: 100%;
+    font: inherit;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 12px;
+}
+
+label span {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.formgrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.formgrid .full {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================================
+   9. TABLE
+========================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+td,
+th {
+    border-bottom: 1px solid #e6ebe7;
+
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background: #edf5f0;
+}
+
+td img {
+    width: 42px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.tablewrap {
+    overflow-x: auto;
+}
+
+.actions {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+
+/* =========================================
+   10. THÔNG BÁO
+========================================= */
+
+.notice {
+    background: #e3f6ea;
+    padding: 14px;
+    border-radius: 8px;
+    color: #12634d;
+}
+
+.error {
+    background: #fff0f0;
+    color: #9e2424;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.muted {
+    color: #697c70;
+}
+
+
+/* =========================================
+   11. THÀNH PHẦN KHÁC
+========================================= */
+
+.inline {
+    display: inline;
+}
+
+.inline button {
+    padding: 8px 10px;
+}
+
+.preview {
+    max-width: 90px;
+    max-height: 120px;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+.admin-footer {
+    text-align: center;
+    padding: 28px;
+    color: #667b6e;
+}
+
+
+/* =========================================
+   13. RESPONSIVE - ĐIỆN THOẠI
+========================================= */
+
+@media (max-width: 700px) {
+
+    .admin-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 0 12px;
+
+        /* Điện thoại không cần sidebar full-height */
+        min-height: auto;
+    }
+
+    .admin-sidebar {
+        position: static;
+        min-height: auto;
+        height: auto;
+    }
+
+    .admin-header {
+        padding: 18px;
+    }
+
+    .admin-content h1 {
+        font-size: 23px;
+    }
+
+    .stats,
+    .formgrid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-nav {
+        gap: 7px;
+    }
+}

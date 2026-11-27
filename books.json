@@ -1,0 +1,72 @@
+{
+    "nha-gia-kim": {
+        "id": "nha-gia-kim",
+        "name": "Nhà giả kim",
+        "author": "Paulo Coelho",
+        "price": 100000,
+        "category": "Văn học",
+        "image": "images/nha-gia-kim.jpg",
+        "description": "Hành trình theo đuổi ước mơ và khám phá vận mệnh của cậu bé chăn cừu Santiago.",
+        "stock": 12
+    },
+    "dac-nhan-tam": {
+        "id": "dac-nhan-tam",
+        "name": "Đắc nhân tâm",
+        "author": "Dale Carnegie",
+        "price": 95000,
+        "category": "Kỹ năng sống",
+        "image": "images/dac-nhan-tam.jpg",
+        "description": "Cuốn sách nổi tiếng về nghệ thuật giao tiếp, ứng xử và xây dựng các mối quan hệ.",
+        "stock": 0
+    },
+    "cay-cam": {
+        "id": "cay-cam",
+        "name": "Cây cam ngọt của tôi",
+        "author": "José Mauro de Vasconcelos",
+        "price": 118000,
+        "category": "Văn học",
+        "image": "images/cay-cam-ngot-cua-toi.jpg",
+        "description": "Câu chuyện cảm động về tuổi thơ, tình yêu thương và sự trưởng thành.",
+        "stock": 8
+    },
+    "nguoi-thay": {
+        "id": "nguoi-thay",
+        "name": "Người thầy",
+        "author": "Nguyễn Chí Vịnh",
+        "price": 267000,
+        "category": "Giáo dục",
+        "image": "images/nguoi-thay.jpg",
+        "description": "Tác phẩm về người thầy, tri thức và những bài học trong cuộc sống.",
+        "stock": 7
+    },
+    "tuoi-tre": {
+        "id": "tuoi-tre",
+        "name": "Tuổi trẻ đáng giá bao nhiêu",
+        "author": "Rosie Nguyễn",
+        "price": 89000,
+        "category": "Kỹ năng sống",
+        "image": "images/Tuoi-tre-dang-gia-bao-nhieu.jpg",
+        "description": "Gợi ý cách học hỏi, trải nghiệm và sử dụng tuổi trẻ có ý nghĩa.",
+        "stock": 4
+    },
+    "di-tim-le-song": {
+        "id": "di-tim-le-song",
+        "name": "Đi tìm lẽ sống",
+        "author": "Viktor E. Frankl",
+        "price": 80000,
+        "category": "Văn học",
+        "image": "images/Di-tim-le-song.jpg",
+        "description": "Tác phẩm suy ngẫm về ý nghĩa cuộc sống và nghị lực con người.",
+        "stock": 5
+    },
+    "dam-bi-ghet": {
+        "id": "dam-bi-ghet",
+        "name": "Dám bị ghét",
+        "author": "Kishimi Ichiro & Koga Fumitake",
+        "price": 85000,
+        "category": "Tâm lý",
+        "image": "images/dam-bi-ghet.jpg",
+        "description": "Cuộc đối thoại về tâm lý học, tự do cá nhân và cách sống tự chủ.",
+        "stock": 10
+    }
+}
